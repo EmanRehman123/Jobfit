@@ -1,0 +1,18 @@
+Data Science Intern
+
+We are looking for a motivated Data Science Intern to join our analytics team.
+
+Responsibilities:
+- Collect, clean and analyze large datasets using Python and Pandas.
+- Build and evaluate machine learning models with Scikit-learn.
+- Perform feature engineering and model evaluation using cross validation.
+- Create data visualizations and dashboards to share insights with the team.
+- Write SQL queries to extract data from relational databases.
+
+Requirements:
+- Currently pursuing a degree in Computer Science, AI, Data Science or a related field.
+- Strong knowledge of Python, NumPy, Pandas and Scikit-learn.
+- Understanding of statistics and machine learning algorithms.
+- Familiarity with SQL and Git.
+- Experience with Power BI or Tableau is a plus.
+- Good communication and teamwork skills.

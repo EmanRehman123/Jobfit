@@ -1,0 +1,73 @@
+skill,category,aliases
+Python,Programming Languages,python
+Java,Programming Languages,java
+JavaScript,Programming Languages,javascript|js|ecmascript
+TypeScript,Programming Languages,typescript
+C++,Programming Languages,c++|cpp
+C#,Programming Languages,c#
+PHP,Programming Languages,php
+Kotlin,Programming Languages,kotlin
+Swift,Programming Languages,swift
+Go,Programming Languages,golang
+R Programming,Programming Languages,r programming|rstudio
+MATLAB,Programming Languages,matlab
+Machine Learning,Data Science & AI,machine learning|ml
+Deep Learning,Data Science & AI,deep learning
+Natural Language Processing,Data Science & AI,natural language processing|nlp
+Computer Vision,Data Science & AI,computer vision|opencv
+Data Analysis,Data Science & AI,data analysis|data analytics|data analyst
+Data Cleaning,Data Science & AI,data cleaning|data preprocessing|data wrangling
+Statistics,Data Science & AI,statistics|statistical analysis
+Feature Engineering,Data Science & AI,feature engineering
+Model Evaluation,Data Science & AI,model evaluation|cross validation
+TF-IDF,Data Science & AI,tf idf|tfidf
+NumPy,Python Libraries,numpy
+Pandas,Python Libraries,pandas
+Scikit-learn,Python Libraries,scikit-learn|scikit learn|sklearn
+TensorFlow,Python Libraries,tensorflow
+PyTorch,Python Libraries,pytorch
+Keras,Python Libraries,keras
+Matplotlib,Python Libraries,matplotlib
+Seaborn,Python Libraries,seaborn
+Streamlit,Python Libraries,streamlit
+Flask,Web Development,flask
+Django,Web Development,django
+FastAPI,Web Development,fastapi
+HTML,Web Development,html|html5
+CSS,Web Development,css|css3
+React,Web Development,react|reactjs|react js
+Node.js,Web Development,node js|nodejs
+REST API,Web Development,rest api|restful|rest apis
+.NET,Web Development,.net|asp.net
+SQL,Databases,sql
+MySQL,Databases,mysql
+PostgreSQL,Databases,postgresql|postgres
+MongoDB,Databases,mongodb
+SQLite,Databases,sqlite
+Power BI,Data Visualization,power bi|powerbi
+Tableau,Data Visualization,tableau
+Excel,Data Visualization,excel|ms excel|microsoft excel
+Data Visualization,Data Visualization,data visualization|data visualisation|dashboards
+Git,Tools & DevOps,git
+GitHub,Tools & DevOps,github
+Docker,Tools & DevOps,docker
+Linux,Tools & DevOps,linux|ubuntu
+AWS,Tools & DevOps,aws|amazon web services
+Azure,Tools & DevOps,azure
+Google Cloud,Tools & DevOps,google cloud|gcp
+CI/CD,Tools & DevOps,ci cd|continuous integration
+Jupyter,Tools & DevOps,jupyter
+VS Code,Tools & DevOps,vs code|visual studio code
+Agile,Tools & DevOps,agile|scrum
+Unit Testing,Tools & DevOps,unit testing|pytest|unittest
+OOP,Computer Science,oop|object oriented
+Data Structures,Computer Science,data structures
+Algorithms,Computer Science,algorithms
+Communication,Soft Skills,communication
+Teamwork,Soft Skills,teamwork|team player|collaboration
+Problem Solving,Soft Skills,problem solving
+Leadership,Soft Skills,leadership
+Time Management,Soft Skills,time management
+Critical Thinking,Soft Skills,critical thinking
+Attention to Detail,Soft Skills,attention to detail
+Presentation Skills,Soft Skills,presentation skills|presentations

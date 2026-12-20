@@ -1,0 +1,16 @@
+Junior Web Developer
+
+We are hiring a Junior Web Developer to build and maintain responsive web applications.
+
+Responsibilities:
+- Develop user interfaces with HTML, CSS, JavaScript and React.
+- Build REST APIs using Node.js or Django.
+- Store and manage data in MySQL or MongoDB.
+- Use Git and GitHub for version control and code reviews.
+- Work in an Agile team with daily stand-ups.
+
+Requirements:
+- Knowledge of HTML, CSS, JavaScript and TypeScript.
+- Experience with React and Node.js.
+- Basic understanding of Docker and CI/CD pipelines is a plus.
+- Good problem solving and communication skills.

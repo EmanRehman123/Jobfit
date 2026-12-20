@@ -1,0 +1,35 @@
+Ali Khan
+BS Artificial Intelligence Student | Islamabad, Pakistan
+
+PROFESSIONAL SUMMARY
+Motivated BS Artificial Intelligence student with hands-on experience in Python, machine learning and data analysis. Enjoys turning raw data into clear insights and building small AI tools that solve real problems.
+
+EDUCATION
+BS Artificial Intelligence, Pak-Austria Fachhochschule (Expected 2028)
+Relevant courses: Programming for AI, Data Structures, Algorithms, Statistics, Object Oriented Programming (OOP)
+
+TECHNICAL SKILLS
+Languages: Python, C++, SQL
+Libraries: NumPy, Pandas, Scikit-learn, Matplotlib, Seaborn, Streamlit
+Tools: Git, GitHub, Jupyter, VS Code
+Concepts: Machine Learning, Data Cleaning, Feature Engineering, Model Evaluation, Natural Language Processing
+
+PROJECTS
+Student Performance Predictor
+- Cleaned a dataset of 2,000 student records using Pandas and handled missing values.
+- Trained Linear Regression and Random Forest models with Scikit-learn and compared them with cross validation.
+- Built a simple Streamlit dashboard to show predictions and charts made with Matplotlib.
+
+Movie Review Sentiment Classifier
+- Applied NLP preprocessing (tokenization, stop-word removal) to 5,000 movie reviews.
+- Converted text into TF-IDF vectors and trained a Logistic Regression classifier with 86% accuracy.
+
+Library Management System
+- Designed a C++ console application using OOP concepts and file handling.
+
+EXPERIENCE
+Teaching Assistant (Volunteer) - Programming Fundamentals Lab
+- Helped 30+ first-year students debug Python code and explained problem solving approaches.
+
+SOFT SKILLS
+Teamwork, communication, problem solving, time management
